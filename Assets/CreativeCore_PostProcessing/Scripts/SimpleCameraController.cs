@@ -6,6 +6,8 @@ using UnityEngine;
 
 namespace UnityTemplateProjects
 {
+    /// <summary>
+    /// Simple Camera Controller to fly around the scene
     public class SimpleCameraController : MonoBehaviour
     {
         class CameraState
