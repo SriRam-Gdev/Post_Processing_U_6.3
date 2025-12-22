@@ -10,6 +10,8 @@ namespace UnityTemplateProjects
     /// Simple Camera Controller to fly around the scene
     public class SimpleCameraController : MonoBehaviour
     {
+        /// <summary>
+        /// Class to represent the state of the camera
         class CameraState
         {
             public float yaw;
